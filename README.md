@@ -3,6 +3,7 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/matheuscassiano07/jarvis/actions/workflows/verificar.yml"><img src="https://github.com/matheuscassiano07/jarvis/actions/workflows/verificar.yml/badge.svg" alt="Verificar" /></a>
   <img src="https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=white&labelColor=000000" alt="Python" />
   <img src="https://img.shields.io/badge/Groq-000000?style=for-the-badge&labelColor=000000" alt="Groq" />
   <img src="https://img.shields.io/badge/Llama%203.3-000000?style=for-the-badge&logo=meta&logoColor=white&labelColor=000000" alt="Llama 3.3" />
@@ -62,7 +63,7 @@ python -m venv .venv
 pip install -r requirements.txt
 ```
 
-Crie um arquivo `.env` na raiz com as suas chaves (obrigatórias, o programa encerra sem elas):
+Copie o `.env.example` para `.env` e preencha as suas chaves (obrigatórias, o programa encerra sem elas):
 
 ```env
 GROQ_API_KEY=sua_chave
